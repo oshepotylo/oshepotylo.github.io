@@ -1,44 +1,63 @@
 ---
-title: "Elasticity of Substitution between Transportation Modes: The Case of Russia's Blockade of Ukraine's Ports"
+title: "The elasticity of substitution between transportation modes: Evidence from Russia's blockade of Ukraine's ports"
 description: >-
-  **SSRN Working Paper, 2025. With Mykola Ryzhenkov.**
+  **Economic Modelling, 2026. With Mykola Ryzhenkov.**
   <details class="abstract-toggle"><summary onclick="event.preventDefault();
   event.stopPropagation(); this.closest('details').open =
   !this.closest('details').open;">Show abstract</summary>
-  Ukrainian exports have long relied on Black Sea ports to reach world markets. Combining shipment-level Trade Data Monitor data with conflict intensity near Ukrainian ports, we use Russia's naval blockade as a natural experiment to estimate how exporters substitute between sea and land transport. The blockade cut sea-based export volumes by roughly two-thirds relative to land shipments, with exporters shifting mainly to trucks. The estimated elasticity of substitution between maritime and land transport rises from about 1.1 in the very short run to 1.3–1.5 in the long run, as exporters adapted and alternative corridors developed.
+  This paper estimates the elasticity of substitution between transport modes when maritime access is disrupted at scale, using Russia's blockade of Ukraine's Black Sea and Azov Sea ports as a natural experiment. We combine Trade Data Monitor customs records for 2019–2025 with an index of conflict intensity around Ukrainian ports, and estimate the mapping from that index onto observed relative sea-to-land freight costs. The implied elasticity of substitution is 2.25 to 2.36, with a range of 1.9 to 3.7 across specifications. Substitution was stronger in the first months after the invasion and among destinations at intermediate distances. The response is largest where both modes were genuinely available before the war, not where maritime dependence was highest. It falls after the first months as successive corridor arrangements restored partial maritime access, which identifies the reversibility of modal shifts once the disrupted mode returns.
   </details>
-date: "2025-11-01"
-status: "wip"
+date: "2026-12-01"
+status: "published"
 categories: [ukraine]
 ---
 
-What happens to a country's trade when its ports are shut? Russia's
-full-scale invasion and naval blockade of Ukraine's Black Sea ports provide a
-rare natural experiment. We combine shipment-level Trade Data Monitor records
-with measures of conflict intensity near Ukrainian ports, and use
-difference-in-differences and shift-share designs to identify the causal
-effect of losing access to sea routes.
+Product diversification without transport-mode diversification is incomplete
+resilience. From 24 February 2022, Ukraine lost access to the maritime routes
+that carried roughly two-thirds of its export value. We use Russia's blockade
+of the Black Sea and Azov Sea ports as a natural experiment to estimate a
+parameter that quantitative trade models need but rarely observe directly:
+how easily exporters substitute between sea and land transport.
+
+We combine monthly Trade Data Monitor customs records for 2019–2025, which
+record the transport mode, the 10-digit product and the region of origin, with
+an index of war-related events near Ukraine's ports. A shift-share design
+compares export relationships that relied more on the sea before the war with
+those that relied less, and a mapping from the conflict index onto relative
+sea-to-land freight costs turns the estimates into an elasticity.
 
 ## Key findings
 
-- Products that relied most on sea transport saw the steepest falls in export
-  values and volumes, alongside higher FOB prices and fewer product varieties
-  shipped by sea.
-- The blockade cut sea-based export volumes by **roughly two-thirds** relative
-  to land shipments; exporters switched mainly to road haulage.
-- The elasticity of substitution between maritime and land transport rises
-  from **1.06–1.14 in the very short run to 1.26–1.53 in the long run** —
-  exporters adapt, but slowly, and only as alternative corridors are built.
+- The elasticity of substitution between maritime and overland transport is
+  **2.25 for values and 2.36 for quantities** (1.9 to 3.7 across
+  specifications). The modes are substitutes, but imperfect ones.
+- Overland routes offset only **about a quarter** of the fall in maritime
+  exports.
+- Road crossings into the EU did most of the adjusting for grains and
+  oilseeds; rail carried more of it for minerals and base metals.
+- Substitution is largest where both modes were genuinely available before
+  the war (3.6 for minerals, 5.0 for base metals), not where dependence on the
+  sea was highest. Rerouting was strongest for destinations 1,500–3,000 km
+  away.
+- The elasticity peaked at about 3.3 in the first two months and settled near
+  2.3 as the Black Sea Grain Initiative and Ukraine's own corridor restored
+  partial maritime access. What unwound was the emergency rerouting, not a
+  lasting shift in transport technology.
 
-The estimates matter well beyond Ukraine: they quantify how costly it is for
-an economy to reroute trade when a key transport mode is disrupted, and how
-much of that cost is temporary.
+The policy lesson is that trade resilience depends on transport networks as
+well as on products and markets: backup corridors, multimodal capacity and
+border readiness need to be built before the next disruption, not during it.
 
-Presented at the BOFIT seminar series (Bank of Finland, March 2025) and the
-First International Virtual Conference on Ukraine (August 2024).
+The paper is part of the *Economic Modelling* special issue "Ukraine: Economic
+Insights for Future Policy Actions". Earlier versions were presented at the
+Economic Modelling 2025 Conference (Trinity College Dublin), the 27th
+Göttingen Workshop "International Economic Relations", and the BOFIT seminar
+series (Bank of Finland, March 2025).
 
-**Working paper:** SSRN, 2025. With Mykola Ryzhenkov (Osnabrück University).
-Replication data: Mendeley Data, 2026.
+**Published in:** *Economic Modelling*, 2026, article 107948. Open access
+(CC BY 4.0). With Mykola Ryzhenkov (Osnabrück University).
 
-[SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5759442) ·
-[BOFIT seminar](https://www.suomenpankki.fi/en/news-and-topical/events/calendar/events/bofit2/2025/2025-03-04-ryzhenkov/)
+[Read the article (DOI)](https://doi.org/10.1016/j.econmod.2026.107948) ·
+[ScienceDirect](https://www.sciencedirect.com/science/article/pii/S0264999326004773) ·
+[Replication package (Mendeley Data)](https://doi.org/10.17632/b929443y5b.1) ·
+[Earlier working paper (SSRN)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5759442)
