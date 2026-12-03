@@ -17,7 +17,41 @@
 <width>144</width>
 </image>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Sat, 03 Oct 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>The elasticity of substitution between transportation modes: Evidence from Russia’s blockade of Ukraine’s ports</title>
+  <link>https://shepotylo.com/research/papers/ukraine-port-blockade-transport-modes.html</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Product diversification without transport-mode diversification is incomplete resilience. From 24 February 2022, Ukraine lost access to the maritime routes that carried roughly two-thirds of its export value. We use Russia’s blockade of the Black Sea and Azov Sea ports as a natural experiment to estimate a parameter that quantitative trade models need but rarely observe directly: how easily exporters substitute between sea and land transport.</p>
+<p>We combine monthly Trade Data Monitor customs records for 2019–2025, which record the transport mode, the 10-digit product and the region of origin, with an index of war-related events near Ukraine’s ports. A shift-share design compares export relationships that relied more on the sea before the war with those that relied less, and a mapping from the conflict index onto relative sea-to-land freight costs turns the estimates into an elasticity.</p>
+<section id="key-findings" class="level2">
+<h2 class="anchored" data-anchor-id="key-findings">Key findings</h2>
+<ul>
+<li>The elasticity of substitution between maritime and overland transport is <strong>2.25 for values and 2.36 for quantities</strong> (1.9 to 3.7 across specifications). The modes are substitutes, but imperfect ones.</li>
+<li>Overland routes offset only <strong>about a quarter</strong> of the fall in maritime exports.</li>
+<li>Road crossings into the EU did most of the adjusting for grains and oilseeds; rail carried more of it for minerals and base metals.</li>
+<li>Substitution is largest where both modes were genuinely available before the war (3.6 for minerals, 5.0 for base metals), not where dependence on the sea was highest. Rerouting was strongest for destinations 1,500–3,000 km away.</li>
+<li>The elasticity peaked at about 3.3 in the first two months and settled near 2.3 as the Black Sea Grain Initiative and Ukraine’s own corridor restored partial maritime access. What unwound was the emergency rerouting, not a lasting shift in transport technology.</li>
+</ul>
+<p>The policy lesson is that trade resilience depends on transport networks as well as on products and markets: backup corridors, multimodal capacity and border readiness need to be built before the next disruption, not during it.</p>
+<p>The paper is part of the <em>Economic Modelling</em> special issue “Ukraine: Economic Insights for Future Policy Actions”. Earlier versions were presented at the Economic Modelling 2025 Conference (Trinity College Dublin), the 27th Göttingen Workshop “International Economic Relations”, and the BOFIT seminar series (Bank of Finland, March 2025).</p>
+<p><strong>Published in:</strong> <em>Economic Modelling</em>, 2026, article 107948. Open access (CC BY 4.0). With Mykola Ryzhenkov (Osnabrück University).</p>
+<p><a href="https://doi.org/10.1016/j.econmod.2026.107948">Read the article (DOI)</a> · <a href="https://www.sciencedirect.com/science/article/pii/S0264999326004773">ScienceDirect</a> · <a href="https://doi.org/10.17632/b929443y5b.1">Replication package (Mendeley Data)</a> · <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5759442">Earlier working paper (SSRN)</a></p>
+
+
+<!-- -->
+
+</section>
+
+ ]]></description>
+  <category>ukraine</category>
+  <guid>https://shepotylo.com/research/papers/ukraine-port-blockade-transport-modes.html</guid>
+  <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Is Russia’s economy bigger than Britain’s? Nominal GDP, PPP and the economics of isolation</title>
   <dc:creator>Oleksandr Shepotylo</dc:creator>
@@ -563,37 +597,6 @@
   <category>firms</category>
   <guid>https://shepotylo.com/research/papers/tb-epidemic-productivity-ukraine.html</guid>
   <pubDate>Mon, 14 Sep 2026 00:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Elasticity of Substitution between Transportation Modes: The Case of Russia’s Blockade of Ukraine’s Ports</title>
-  <link>https://shepotylo.com/research/papers/ukraine-port-blockade-transport-modes.html</link>
-  <description><![CDATA[ 
-
-
-
-
-<p>What happens to a country’s trade when its ports are shut? Russia’s full-scale invasion and naval blockade of Ukraine’s Black Sea ports provide a rare natural experiment. We combine shipment-level Trade Data Monitor records with measures of conflict intensity near Ukrainian ports, and use difference-in-differences and shift-share designs to identify the causal effect of losing access to sea routes.</p>
-<section id="key-findings" class="level2">
-<h2 class="anchored" data-anchor-id="key-findings">Key findings</h2>
-<ul>
-<li>Products that relied most on sea transport saw the steepest falls in export values and volumes, alongside higher FOB prices and fewer product varieties shipped by sea.</li>
-<li>The blockade cut sea-based export volumes by <strong>roughly two-thirds</strong> relative to land shipments; exporters switched mainly to road haulage.</li>
-<li>The elasticity of substitution between maritime and land transport rises from <strong>1.06–1.14 in the very short run to 1.26–1.53 in the long run</strong> — exporters adapt, but slowly, and only as alternative corridors are built.</li>
-</ul>
-<p>The estimates matter well beyond Ukraine: they quantify how costly it is for an economy to reroute trade when a key transport mode is disrupted, and how much of that cost is temporary.</p>
-<p>Presented at the BOFIT seminar series (Bank of Finland, March 2025) and the First International Virtual Conference on Ukraine (August 2024).</p>
-<p><strong>Working paper:</strong> SSRN, 2025. With Mykola Ryzhenkov (Osnabrück University). Replication data: Mendeley Data, 2026.</p>
-<p><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5759442">SSRN</a> · <a href="https://www.suomenpankki.fi/en/news-and-topical/events/calendar/events/bofit2/2025/2025-03-04-ryzhenkov/">BOFIT seminar</a></p>
-
-
-<!-- -->
-
-</section>
-
- ]]></description>
-  <category>ukraine</category>
-  <guid>https://shepotylo.com/research/papers/ukraine-port-blockade-transport-modes.html</guid>
-  <pubDate>Sat, 01 Nov 2025 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Russian economy on life support</title>
